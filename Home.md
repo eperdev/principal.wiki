@@ -2,12 +2,12 @@
 
 
 # Invariantes
-### [Conceito](InvariantesConceito)
-### [Exemplo 1: Conta Bancária](InvariantesExemplo1ContaBancaria)
-### [Exemplo 2: Pedido de Compra](InvariantesExemplo2PedidoCompra)
-### [Diferença entre Invariantes e Regras de Negócio](DiferencaInvariantesERegrasDeNegocio)
+### [Conceito](invariantes-conceito)
+### [Exemplo 1: Conta Bancária](invariantes-exemplo-1-conta-bancaria)
+### [Exemplo 2: Pedido de Compra](invariantes-exemplo-2-pedido-de-compra)
+### [Diferença entre Invariantes e Regras de Negócio](diferenca-invariantes-e-regras-de-negocio)
 ### [Invariantes e Regras de Negócio no Dia-a-Dia da Squad Ágil](DiferencaInvariantesERegrasDeNegocio)
-### [Invariantes e Desenvolvedores](InvariantesEDesenvolvedores)
+### [Invariantes e Desenvolvedores](invariantes-e-desenvolvedores)
 
 # Estrutura de Projeto
 
