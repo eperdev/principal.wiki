@@ -1,6 +1,5 @@
 Welcome to the principal wiki!
 
-[Organização de Pacotes](OrganizacaoPacotes)
 
 # Invariantes
 ### [Conceito](InvariantesConceito)
@@ -10,3 +9,7 @@ Welcome to the principal wiki!
 ### [Invariantes e Regras de Negócio no Dia-a-Dia da Squad Ágil](DiferencaInvariantesERegrasDeNegocio)
 ### [Invariantes e Desenvolvedores](InvariantesEDesenvolvedores)
 
+# Estrutura de Projeto
+
+### [Organização de Pacotes](OrganizacaoPacotes)
+### [Responsabilidades e Tipos de Objeto](Responsabilidades-e-Tipos-de-Objeto)
