@@ -6,7 +6,7 @@
 ### [Exemplo 1: Conta Bancária](invariantes-exemplo-1-conta-bancaria)
 ### [Exemplo 2: Pedido de Compra](invariantes-exemplo-2-pedido-de-compra)
 ### [Diferença entre Invariantes e Regras de Negócio](diferenca-invariantes-e-regras-de-negocio)
-### [Invariantes e Regras de Negócio no Dia-a-Dia da Squad Ágil](DiferencaInvariantesERegrasDeNegocio)
+### [Invariantes e Regras de Negócio no Dia-a-Dia da Squad Ágil](invariantes-e-regras-de-negocio-no-dia-a-dia-da-squad-agil)
 ### [Invariantes e Desenvolvedores](invariantes-e-desenvolvedores)
 
 # Estrutura de Projeto
@@ -14,3 +14,9 @@
 ### [Arquitetura e Camadas]()
 ### [Organização de Pacotes](organizacao-de-pacotes)
 ### [Responsabilidades e Tipos de Objeto](responsabilidades-e-tipos-de-objeto)
+
+# Oracle Cloud
+
+### [Instalando Docker em uma instância Ubuntu VPS na Oracle Cloud](instalando‐docker‐em‐uma‐instancia‐ubuntu‐vps‐na‐oracle‐cloud)
+### [Passo-a-Passo para Deploy na Oracle Cloud usando Docker e Container Registry](passo‐a‐passo‐deploy‐na‐oracle‐cloud‐usando‐docker‐e‐container‐registry)
+
