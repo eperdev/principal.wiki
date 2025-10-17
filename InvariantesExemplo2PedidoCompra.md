@@ -1,7 +1,5 @@
 # Exemplo 2
 
----
-
 ### 💼 Cenário: Pedido de Compra (`Order`)
 
 Temos duas entidades principais:
