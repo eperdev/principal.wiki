@@ -1,5 +1,7 @@
 # Exemplo 2
 
+---
+
 ### 💼 Cenário: Pedido de Compra (`Order`)
 
 Temos duas entidades principais:
@@ -171,8 +173,6 @@ public class OrderItem {
 
 4. **Evolução controlada:**
    Se amanhã o negócio mudar (ex: permitir preço zero para brindes), você altera **apenas uma invariante**.
-
----
 
 #### 🧩 Exemplo de uso:
 
