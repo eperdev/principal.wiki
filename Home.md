@@ -12,5 +12,5 @@
 # Estrutura de Projeto
 
 ### [Arquitetura e Camadas]()
-### [Organização de Pacotes](OrganizacaoPacotes)
-### [Responsabilidades e Tipos de Objeto](Responsabilidades-e-Tipos-de-Objeto)
+### [Organização de Pacotes](organizacao-de-pacotes)
+### [Responsabilidades e Tipos de Objeto](responsabilidades-e-tipos-de-objeto)
