@@ -20,3 +20,7 @@
 ### [Instalando Docker em uma instância Ubuntu VPS na Oracle Cloud](instalando‐docker‐em‐uma‐instancia‐ubuntu‐vps‐na‐oracle‐cloud)
 ### [Passo-a-Passo para Deploy na Oracle Cloud usando Docker e Container Registry](passo‐a‐passo‐deploy‐na‐oracle‐cloud‐usando‐docker‐e‐container‐registry)
 
+# Ferramentas
+
+### [Usando o jenkins apartir de um container docker](usando‐jenkins‐apartir‐de‐um‐container‐docker)
+
