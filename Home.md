@@ -1,5 +1,6 @@
 
-
+# 🛡️ Guia de Referência
+### [Cópia Defensiva](copia-defensiva)
 
 # Invariantes
 ### [Conceito](invariantes-conceito)
