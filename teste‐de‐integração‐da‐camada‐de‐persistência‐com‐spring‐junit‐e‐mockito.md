@@ -10,9 +10,7 @@ Certifique-se de que o `spring-boot-starter-test` está configurado no seu `p
 
 Crie uma nova classe de teste e adicione as anotações necessárias: 
 
-java
-
-```
+```java
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -77,15 +75,15 @@ public class SeuRepositorioTest {
 
 Exemplo completo
 
-java
 
-```
+```java
 import com.example.demo.model.SeuModelo;
 import com.example.demo.repository.SeuRepositorio;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith
 ```
 
+---
 
 Para realizar um teste de integração de uma classe **Repository** com JUnit e Spring, a abordagem recomendada é utilizar a anotação `@DataJpaTest` em conjunto com um banco de dados em memória, como o H2. O Mockito geralmente não é necessário para testes de repositório, pois o objetivo é testar a interação real com o banco de dados. 
 
@@ -93,9 +91,7 @@ Pré-requisitos
 
 Certifique-se de ter as seguintes dependências no seu arquivo `pom.xml` (Maven) ou `build.gradle` (Gradle). O `spring-boot-starter-test` já inclui JUnit, Mockito e outras utilidades de teste. 
 
-xml
-
-```
+```xml
 <!-- Maven pom.xml -->
 <dependency>
     <groupId>org.springframework.boot</groupId>
@@ -115,9 +111,7 @@ Exemplo de Teste de Integração de Repository
 
 Considere uma entidade `Produto` e sua interface `ProdutoRepository`:
 
-java
-
-```
+```java
 // Entidade Produto
 @Entity
 public class Produto {
@@ -134,13 +128,9 @@ public interface ProdutoRepository extends JpaRepository<Produto, Long> {
 }
 ```
 
-Use o código com cuidado.
-
 Abaixo está a classe de teste de integração: 
 
-java
-
-```
+```java
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -185,8 +175,6 @@ public class ProdutoRepositoryIntegrationTest {
 }
 ```
 
-Use o código com cuidado.
-
 Principais Anotações e Conceitos
 
 - **`@DataJpaTest`**: Esta anotação é a chave para o teste de integração de repositório. Ela configura automaticamente o Spring para usar um banco de dados em memória (se disponível, como o H2) e carrega apenas os beans relacionados à camada JPA. A cada teste, o contexto é limpo (rollback), garantindo isolamento entre os testes.
@@ -196,7 +184,6 @@ Principais Anotações e Conceitos
 Por que não usar Mockito para testes de Repository?
 
 Testes de repositório são, por definição, **testes de integração**, pois testam a interação entre seu código e o banco de dados real (mesmo que em memória). O Mockito é usado principalmente em **testes unitários** (por exemplo, na camada de Serviço) para simular (mockar) as dependências (como o próprio repositório), isolando a lógica de negócios da interação com o banco de dados.
-
 
 ---
 
@@ -225,9 +212,7 @@ Exemplo de Uso
 
 Considere uma entidade `Usuario` para MongoDB e seu repositório:
 
-java
-
-```
+```java
 // Entidade Usuario (MongoDB)
 @Document(collection = "usuarios")
 public class Usuario {
@@ -243,13 +228,10 @@ public interface UsuarioRepository extends MongoRepository<Usuario, String> {
 }
 ```
 
-Use o código com cuidado.
-
 A classe de teste usando `@DataMongoTest`:
 
-java
 
-```
+```java
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.data.mongo.DataMongoTest;
@@ -283,7 +265,5 @@ public class UsuarioRepositoryIntegrationTest {
     }
 }
 ```
-
-Use o código com cuidado.
 
 Em resumo, a escolha entre `@DataJpaTest` e `@DataMongoTest` depende inteiramente do **tipo de banco de dados** que sua aplicação está utilizando para persistência.
