@@ -28,3 +28,5 @@
 # Testes
 
 ### [Teste Unitário da Camada Web com Spring Boot](teste‐unitário‐da‐camada‐web‐com‐spring‐boot)
+### [Teste de Integração da Camada de Persistência com Spring, JUnit e Mockito](teste‐de‐integração‐da‐camada‐de‐persistência‐com‐spring‐junit‐e‐mockito)
+ 
